@@ -4,7 +4,7 @@
 Your stomach should digest itself #shorts
 
 **Description**
-Your stomach is filled with acid and enzymes strong enough to break down meat, and your stomach wall is made of meat too. So it covers itself in a thick layer of mucus that holds a base, which neutralizes the acid before it touches the wall. Some acid still gets through and wears down the cells, so the stomach keeps replacing them, half a million cells every minute. Every few days you have a brand-new stomach lining. Your stomach does digest itself. It just rebuilds itself faster.
+Your stomach should digest itself. Its acid can break down meat, and your stomach is made of meat. So it coats itself in thick mucus that neutralizes the acid. But some acid still gets through and kills cells. So it replaces them, half a million every minute. Your stomach does digest itself. It just rebuilds faster.
 
 #science #biology #humanbody #stomach #howitworks
 
