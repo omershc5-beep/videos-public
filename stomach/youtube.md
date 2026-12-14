@@ -10,3 +10,6 @@ Your stomach is filled with acid and enzymes strong enough to break down meat, a
 
 **Tags**
 why doesn't the stomach digest itself, stomach acid, stomach lining, mucus, digestion, human body, biology, anatomy, cells, science, shorts
+
+**Comment** (מהערוץ, אחרי ההעלאה)
+comment: Your stomach lining is brand new every few days. So is the stomach you have today really the same one you had last week? Where would you draw the line?

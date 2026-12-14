@@ -10,3 +10,6 @@ One candy turns a bottle of soda into a fountain. The soda is full of gas, squee
 
 **Tags**
 mentos and coke, mentos soda fountain, why does mentos explode, nucleation, carbon dioxide, bubbles, soda, physics, chemistry, science experiment, science, shorts
+
+**Comment** (מהערוץ, אחרי ההעלאה)
+comment: Quick test before you try it: diet soda or regular soda, which one makes the bigger fountain? Hint: the sugar isn't the answer. What's your guess?
